@@ -1,0 +1,3 @@
+# App Self-Hosted Local
+
+> Local-first web application.

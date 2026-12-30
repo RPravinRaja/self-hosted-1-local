@@ -1,0 +1,6 @@
+{
+  "$schema": "./node_modules/knip/schema.json",
+  "ignoreExportsUsedInFile": true,
+  "entry": ["src/client/main.ts", "scripts/*.ts", "public/theme-boot.js"],
+  "project": ["src/**/*.{ts,js,svelte,css}", "scripts/**/*.ts", "tests/**/*.ts"]
+}
