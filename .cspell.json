@@ -78,6 +78,7 @@
     "iPadOS",
     "jsonc",
     "justfile",
+    "KHTML",
     "knip",
     "lhci",
     "lighthouseci",
@@ -109,6 +110,7 @@
     "pointermove",
     "popstate",
     "Pravin",
+    "precaching",
     "Raja",
     "rrggbb",
     "sahpool",
@@ -145,6 +147,7 @@
     "webmanifest",
     "Wordmark",
     "workbox",
+    "yourdomain",
     "zstd"
   ]
 }
