@@ -169,12 +169,12 @@ async function main(): Promise<void> {
     const jsEscapedDescription = escapeJsSingle(description);
     const isOriginalAuthor = owner.trim().toLowerCase() === 'pravin raja r';
     const originalCopyright =
-      currentYear === '2026'
-        ? 'Copyright (c) 2026 Pravin Raja R'
-        : `Copyright (c) 2026-${currentYear} Pravin Raja R`;
+      currentYear === '2027'
+        ? 'Copyright (c) 2027 Pravin Raja R'
+        : `Copyright (c) 2027-${currentYear} Pravin Raja R`;
     const licenseCopyright = isOriginalAuthor
       ? originalCopyright
-      : `Copyright (c) ${currentYear} ${owner}\nCopyright (c) 2026 Pravin Raja R`;
+      : `Copyright (c) ${currentYear} ${owner}\nCopyright (c) 2027 Pravin Raja R`;
 
     const supportSecurityLinkOld = [
       '      <a',
@@ -263,11 +263,11 @@ async function main(): Promise<void> {
       ],
       ['src/client/pages/Refunds.svelte', [['support@example.com', supportEmail]]],
       ['src/client/pages/Terms.svelte', [['App Starter', htmlOwner]]],
-      ['LICENSE', [['Copyright (c) 2026 Pravin Raja R', licenseCopyright]]],
+      ['LICENSE', [['Copyright (c) 2027 Pravin Raja R', licenseCopyright]]],
       [
         'README.md',
         [
-          ['© 2026 Pravin Raja R', `© ${currentYear} ${owner}`],
+          ['© 2027 Pravin Raja R', `© ${currentYear} ${owner}`],
           ['yourdomain.com', domain],
         ],
       ],
@@ -320,7 +320,7 @@ async function main(): Promise<void> {
       ],
       [
         'public/.well-known/gpc.json',
-        [['"lastUpdate": "2026-12-12"', `"lastUpdate": "${todayIso}"`]],
+        [['"lastUpdate": "2027-01-01"', `"lastUpdate": "${todayIso}"`]],
       ],
       [
         'public/.well-known/security.txt',
